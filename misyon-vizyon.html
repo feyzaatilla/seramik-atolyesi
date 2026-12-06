@@ -12,7 +12,6 @@
   <meta name="description" content="Terra Atölye: el yapımı seramik ürünler, çömlek kursları ve atölye hizmetleri.">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
   <link rel="stylesheet" type="text/css" href="css/vendor.css">
   <link rel="stylesheet" type="text/css" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,51 +19,8 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Quattrocento:wght@400;700&display=swap"
     rel="stylesheet">
-  <script src="js/modernizr.js"></script>
 
-  <!-- Terra Atölye renk paleti ve özelleştirmeler -->
-  <style>
-    :root {
-      --terra: #A65A41;
-      --terra-koyu: #8F4A33;
-      --toprak: #3E2C23;
-      --krem: #F6EFE6;
-      --kil: #D9C3A5;
-      --zeytin: #6B7A5A;
-    }
-    body { background: var(--krem); color: var(--toprak); font-family: "Quattrocento", serif; }
-    h1, h2, h3, h4, h5, .marka { font-family: "Lora", serif; }
-    .site-header { background: var(--terra) !important; }
-    .marka { color: #fff; font-size: 1.7rem; text-decoration: none; letter-spacing: .02em; }
-    .marka:hover { color: var(--kil); }
-    #bdNavbar .nav-link { color: #fff; }
-    #bdNavbar .nav-link:hover { color: var(--kil); }
-    .text-primary { color: var(--terra-koyu) !important; }
-    .btn-dark { background: var(--toprak); border-color: var(--toprak); }
-    .btn-dark:hover { background: var(--terra-koyu); border-color: var(--terra-koyu); }
-    a:focus-visible, button:focus-visible, .nav-link:focus-visible {
-      outline: 3px solid var(--kil); outline-offset: 3px;
-    }
-    main a:focus-visible, main button:focus-visible { outline-color: var(--toprak); }
-    .skip-link { position: absolute; left: -999px; top: 0; background: #fff; color: var(--toprak); padding: .5rem 1rem; z-index: 2000; }
-    .skip-link:focus { left: 0; }
-    .terra-swiper { background: #fff; border-radius: 4px; overflow: hidden; }
-    .slide-kart { display: block; color: inherit; text-decoration: none; }
-    .slide-kart img { width: 100%; height: 100%; max-height: 460px; object-fit: cover; }
-    .slide-kart h3 { font-size: 1.9rem; }
-    .terra-pagination { position: static; padding: 1rem 0; text-align: center; }
-    .terra-pagination .swiper-pagination-bullet-active { background: var(--terra); }
-    .duyuru-kart img { height: 200px; object-fit: cover; }
-    .duyuru-kart { transition: transform .2s; }
-    .duyuru-kart:hover { transform: translateY(-4px); }
-    #footer a { color: var(--kil); }
-    #footer { background: var(--toprak); color: #fff; }
-    @media (max-width: 991.98px) {
-      #bdNavbar { background: var(--krem); }
-      #bdNavbar .nav-link { color: var(--toprak); }
-    }
-    @media (prefers-reduced-motion: reduce) { .duyuru-kart { transition: none; } }
-  </style>
+  <link rel="stylesheet" type="text/css" href="css/terra.css">
 </head>
 
 <body>
@@ -292,19 +248,10 @@
     </div>
   </footer>
 
-  <script src="js/jquery.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
     crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
-  <script src="js/plugins.js"></script>
   <script src="js/script.js"></script>
-  <script>
-    window.addEventListener('load', function () {
-      var p = document.querySelector('.preloader');
-      if (p) { p.style.display = 'none'; }
-    });
-  </script>
 </body>
 
 </html>
