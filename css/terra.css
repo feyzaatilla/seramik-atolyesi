@@ -56,3 +56,4 @@ main a:focus-visible, main button:focus-visible { outline-color: var(--toprak); 
 .birim-baslik strong { font-size: 1.5rem; font-weight: 500; }
 .birim-baslik small { font-family: "Quattrocento", serif; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { .birim-kart img { transition: none; } .birim-kart:hover img { transform: none; } }
+.duyuru-tur { background: #56644A; font-weight: 500; }
