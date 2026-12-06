@@ -37,6 +37,7 @@ main a:focus-visible, main button:focus-visible { outline-color: var(--toprak); 
 @media (max-width: 991.98px) {
   #bdNavbar { background: var(--krem); }
   #bdNavbar .nav-link { color: var(--toprak); }
+  #bdNavbar .svg-white { fill: var(--toprak); color: var(--toprak); }
 }
 @media (prefers-reduced-motion: reduce) { .duyuru-kart { transition: none; } }
 .duyuru-modal-resim { width: 100%; max-height: 280px; object-fit: cover; }
@@ -59,3 +60,5 @@ main a:focus-visible, main button:focus-visible { outline-color: var(--toprak); 
 .duyuru-tur { background: #56644A; font-weight: 500; }
 #bdNavbar .nav-link.active { text-decoration: underline; text-underline-offset: 6px; }
 .dropdown-item.active, .dropdown-item:active { background: var(--terra-koyu); color: #fff; }
+/* Mobil menüde yazılar ekrana sığsın */
+.offcanvas.show a.nav-link { font-size: 1.4rem; }
