@@ -57,3 +57,5 @@ main a:focus-visible, main button:focus-visible { outline-color: var(--toprak); 
 .birim-baslik small { font-family: "Quattrocento", serif; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { .birim-kart img { transition: none; } .birim-kart:hover img { transform: none; } }
 .duyuru-tur { background: #56644A; font-weight: 500; }
+#bdNavbar .nav-link.active { text-decoration: underline; text-underline-offset: 6px; }
+.dropdown-item.active, .dropdown-item:active { background: var(--terra-koyu); color: #fff; }
