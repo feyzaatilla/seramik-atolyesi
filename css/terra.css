@@ -62,3 +62,4 @@ main a:focus-visible, main button:focus-visible { outline-color: var(--toprak); 
 .dropdown-item.active, .dropdown-item:active { background: var(--terra-koyu); color: #fff; }
 /* Mobil menüde yazılar ekrana sığsın */
 .offcanvas.show a.nav-link { font-size: 1.4rem; }
+.footer-harita { width: 100%; height: 180px; border: 0; border-radius: 4px; }
