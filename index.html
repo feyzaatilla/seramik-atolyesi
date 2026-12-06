@@ -260,10 +260,7 @@
           </div>
           <div class="swiper-button-prev"></div>
           <div class="swiper-button-next"></div>
-          <div class="slider-kontrol">
-            <div class="swiper-pagination terra-pagination"></div>
-            <button type="button" class="btn btn-sm btn-outline-dark" id="sliderDurdur">Durdur</button>
-          </div>
+          <div class="swiper-pagination terra-pagination"></div>
         </div>
       </div>
     </section>
@@ -404,18 +401,6 @@
       pagination: { el: '.terra-pagination', clickable: true },
       navigation: { nextEl: '.terra-swiper .swiper-button-next', prevEl: '.terra-swiper .swiper-button-prev' },
       a11y: { prevSlideMessage: 'Önceki ürün', nextSlideMessage: 'Sonraki ürün', paginationBulletMessage: '{{index}}. ürüne git' }
-    });
-
-    // Slider'ı durdur / yeniden başlat
-    var durdurDugmesi = document.getElementById('sliderDurdur');
-    durdurDugmesi.addEventListener('click', function () {
-      if (slider.autoplay.running) {
-        slider.autoplay.stop();
-        durdurDugmesi.textContent = 'Başlat';
-      } else {
-        slider.autoplay.start();
-        durdurDugmesi.textContent = 'Durdur';
-      }
     });
 
   </script>
