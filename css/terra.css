@@ -71,3 +71,4 @@ main a:focus-visible, main button:focus-visible { outline-color: var(--toprak); 
 .terra-swiper .swiper-button-prev:focus-visible, .terra-swiper .swiper-button-next:focus-visible { outline: 3px solid var(--toprak); }
 .slider-kontrol { display: flex; justify-content: center; align-items: center; gap: 1rem; }
 .slider-kontrol .terra-pagination { width: auto; }
+#duyuruEkler a { color: var(--terra-koyu); text-decoration: underline; }

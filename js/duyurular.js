@@ -7,7 +7,7 @@ const DUYURULAR = [
     baslik: 'Kış dönemi seramik kursu kayıtları başladı',
     ozet: 'Başlangıç ve ileri seviye çömlek kursları için kontenjanlar sınırlı.',
     icerik: 'Kış dönemi seramik kurslarımız 7 Aralık’ta başlıyor. Başlangıç seviyesinde çark kullanımı, ileri seviyede sır teknikleri anlatılacak. Kontenjan her grup için 10 kişiyle sınırlıdır. Kurs programı ve kayıt formu ekte yer almaktadır.',
-    ekler: [{ tur: 'PDF', ad: 'kurs-programi.pdf' }, { tur: 'Word', ad: 'kayit-formu.docx' }],
+    ekler: [{ tur: 'PDF', ad: 'kurs-programi.pdf', dosya: 'dosyalar/kurs-programi.pdf' }, { tur: 'Word', ad: 'kayit-formu.docx', dosya: 'dosyalar/kayit-formu.docx' }],
     resim: 'images/duyuru-1.jpeg'
   },
   {
@@ -15,7 +15,7 @@ const DUYURULAR = [
     baslik: 'Yeni koleksiyon: Toprak Tonları kupa serisi',
     ozet: 'El yapımı, her biri tek parça kupalar mağazamızda.',
     icerik: 'Toprak Tonları serisi, doğal sırlarla pişirilmiş el yapımı kupalardan oluşuyor. Her kupa tek tek şekillendirildiği için birbirinden küçük farklar taşır. Seri sınırlı sayıda üretilmiştir.',
-    ekler: [{ tur: 'Resim', ad: 'toprak-tonlari-seri.jpg' }],
+    ekler: [{ tur: 'Resim', ad: 'toprak-tonlari-seri.jpg', dosya: 'images/duyuru-2.jpeg' }],
     resim: 'images/duyuru-2.jpeg'
   },
   {
@@ -23,7 +23,7 @@ const DUYURULAR = [
     baslik: 'Yeni yıl seramik sergisine davetlisiniz',
     ozet: 'Atölye öğrencilerinin eserleri 20-31 Aralık tarihlerinde sergilenecek.',
     icerik: 'Bu yıl atölyemizde üretilen öğrenci eserleri 20-31 Aralık tarihleri arasında Terra Atölye mağaza katında sergilenecek. Giriş ücretsizdir. Açılış 20 Aralık saat 18.00’de yapılacaktır.',
-    ekler: [{ tur: 'PDF', ad: 'sergi-davetiyesi.pdf' }],
+    ekler: [{ tur: 'PDF', ad: 'sergi-davetiyesi.pdf', dosya: 'dosyalar/sergi-davetiyesi.pdf' }],
     resim: 'images/duyuru-3.jpeg'
   },
   {
@@ -31,7 +31,7 @@ const DUYURULAR = [
     baslik: 'Hafta sonu çocuk çamur atölyesi',
     ozet: '7-12 yaş için cumartesi günleri ücretsiz tanışma seansı.',
     icerik: 'Cumartesi günleri saat 11.00’de çocuklar için çamur atölyesi düzenliyoruz. Tüm malzemeler atölyemiz tarafından sağlanır. Katılmak için veli onay formunu doldurmanız yeterlidir.',
-    ekler: [{ tur: 'Word', ad: 'veli-onay-formu.docx' }],
+    ekler: [{ tur: 'Word', ad: 'veli-onay-formu.docx', dosya: 'dosyalar/veli-onay-formu.docx' }],
     resim: 'images/duyuru-4.jpeg'
   },
   {
@@ -39,7 +39,7 @@ const DUYURULAR = [
     baslik: 'Sonbahar indirimi: seçili ürünlerde %15',
     ozet: 'Vazo ve dekor ürünlerinde indirim 30 Kasım’a kadar sürüyor.',
     icerik: 'Mağazamızdaki seçili vazo ve dekor ürünlerinde 30 Kasım’a kadar %15 indirim uygulanacaktır. İndirim atölye mağazasında geçerlidir.',
-    ekler: [{ tur: 'Resim', ad: 'sonbahar-indirimi.jpg' }],
+    ekler: [{ tur: 'Resim', ad: 'sonbahar-indirimi.jpg', dosya: 'images/duyuru-5.jpeg' }],
     resim: 'images/duyuru-5.jpeg'
   },
   {
@@ -84,10 +84,10 @@ document.addEventListener('show.bs.modal', function (e) {
   document.getElementById('duyuruBaslik').textContent = d.baslik;
   document.getElementById('duyuruTarih').textContent = tarihYaz(d.tarih);
   document.getElementById('duyuruIcerik').textContent = d.icerik;
-  // Ekli dosyalar (PDF, Word, resim) varsa listele
+  // Ekli dosyalar (PDF, Word, resim) varsa indirilebilir bağlantı olarak listele
   document.getElementById('duyuruEkler').innerHTML = d.ekler.length
     ? '<h3 class="fs-6 mt-3">Ekler</h3><ul class="list-unstyled mb-0">' +
-      d.ekler.map(e => `<li><span class="badge text-bg-light border">${e.tur}</span> ${e.ad}</li>`).join('') + '</ul>'
+      d.ekler.map(e => `<li><span class="badge text-bg-light border">${e.tur}</span> <a href="${e.dosya}" target="_blank" rel="noopener">${e.ad}</a></li>`).join('') + '</ul>'
     : '';
   const resim = document.getElementById('duyuruResim');
   resim.src = d.resim;
